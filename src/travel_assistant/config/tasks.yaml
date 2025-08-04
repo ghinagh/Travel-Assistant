@@ -1,0 +1,32 @@
+flight_check_task:
+  description: >
+    Check available flights to {destination} for the travel dates provided.
+    Provide options including airlines, times, and prices.
+  expected_output: >
+    A list of available flights with airline, departure time, arrival time,
+    duration, and price for {destination} on {travel_date}.
+  agent: flight_checker
+
+hotel_suggestion_task:
+  description: >
+    Find and suggest hotels in {destination} that match user preferences
+    for check-in on {check_in_date} and check-out on {check_out_date}.
+  expected_output: >
+    A list of recommended hotels with ratings, prices, and key amenities.
+  agent: hotel_suggester
+
+tour_recommendation_task:
+  description: >
+    Research popular tours and activities available at {destination}.
+    Provide personalized suggestions based on user interests {interests}.
+  expected_output: >
+    A list of tours and activities with descriptions, prices, and timings.
+  agent: tour_guide
+
+travel_advice_task:
+  description: >
+    Provide travel tips, safety information, and important advice for {destination}.
+  expected_output: >
+    A detailed travel advice guide covering safety, local customs,
+    transportation, and other useful tips.
+  agent: travel_advisor
